@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Approvals - GovServices Admin</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/webp" href="images/stackly logo.webp">
+</head>
+<body class="dashboard-body">
+
+  <div class="sidebar-overlay"></div>
+
+  <div class="dashboard-layout">
+
+    <aside class="dashboard-sidebar">
+      <div class="sidebar-header">
+        <a href="index.html" class="logo">
+          <img src="images/stackly logo.webp" alt="GovServices" style="height:60px;width:auto;">
+          
+        </a>
+      </div>
+
+      <div class="sidebar-user">
+        <div class="avatar display-avatar"></div>
+        <div class="user-info">
+          <h4 class="display-name"></h4>
+          <span class="display-role"></span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-label">Main</div>
+        <a href="dashboard-admin.html"><i class="fas fa-th-large"></i> Dashboard</a>
+        <a href="manage-users.html"><i class="fas fa-users"></i> Manage Users</a>
+        <a href="applications.html"><i class="fas fa-file-alt"></i> Applications</a>
+        <a href="approvals.html" class="active"><i class="fas fa-check-circle"></i> Approvals</a>
+        <a href="settings.html"><i class="fas fa-cog"></i> Settings</a>
+        <div class="nav-label">Reports</div>
+        <a href="analytics.html"><i class="fas fa-chart-bar"></i> Analytics</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <a href="#" class="logout-link"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </div>
+    </aside>
+
+    <div class="dashboard-main">
+
+      <div class="dashboard-topbar">
+        <div style="display:flex;align-items:center;gap:15px;">
+          <button class="toggle-sidebar"><i class="fas fa-bars"></i></button>
+          <h1 class="page-title">Approvals</h1>
+        </div>
+        <div class="topbar-right">
+          <div class="notification-icon">
+            <i class="fas fa-bell"></i>
+            <span class="badge">7</span>
+          </div>
+          <div class="user-dropdown">
+            <div class="avatar-sm display-avatar"></div>
+            <span class="display-name"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dashboard-content">
+
+        <div class="page-header-row">
+          <div>
+            <h2>Pending Approvals</h2>
+            <p>Review and process applications awaiting your decision.</p>
+          </div>
+          <div class="page-actions">
+            <select style="padding:10px 15px;border:2px solid #e5e7eb;border-radius:10px;font-size:14px;outline:none;background:var(--white);color:var(--text-dark);">
+              <option>All Services</option>
+              <option>Passport</option>
+              <option>Birth Certificate</option>
+              <option>Tax Filing</option>
+              <option>Visa</option>
+              <option>Business License</option>
+            </select>
+            <button class="btn-primary-action"><i class="fas fa-filter"></i> Filter</button>
+          </div>
+        </div>
+
+        <div class="stat-mini-grid">
+          <div class="stat-mini-card">
+            <div class="stat-mini-value" style="color:#f59e0b;">18</div>
+            <div class="stat-mini-label">Awaiting Review</div>
+          </div>
+          <div class="stat-mini-card">
+            <div class="stat-mini-value" style="color:#1a73e8;">7</div>
+            <div class="stat-mini-label">In Progress</div>
+          </div>
+          <div class="stat-mini-card">
+            <div class="stat-mini-value" style="color:#10b981;">112</div>
+            <div class="stat-mini-label">Approved This Month</div>
+          </div>
+          <div class="stat-mini-card">
+            <div class="stat-mini-value" style="color:var(--primary);">94%</div>
+            <div class="stat-mini-label">Approval Rate</div>
+          </div>
+        </div>
+
+        <div class="dashboard-card">
+          <div class="card-header">
+            <h3>Pending Review</h3>
+            <span style="font-size:13px;color:var(--text-light);">18 items need your attention</span>
+          </div>
+          <div class="card-body" style="padding:0;">
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Applicant</th>
+                    <th>Service</th>
+                    <th>ID</th>
+                    <th>Date</th>
+                    <th>Priority</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td data-label="Applicant">
+                      <div class="user-cell">
+                        <div class="user-avatar gold">MW</div>
+                        <div class="user-meta">
+                          <strong>Mark Wilson</strong>
+                          <span>mark.w@email.com</span>
+                        </div>
+                      </div>
+                    </td>
+                    <td data-label="Service">Birth Certificate</td>
+                    <td data-label="ID">#BRT-2024-0917</td>
+                    <td data-label="Date">10 Jun 2026</td>
+                    <td data-label="Priority"><span class="status-badge pending" style="font-size:11px;">High</span></td>
+                    <td data-label="Action">
+                      <div style="display:flex;gap:6px;">
+                        <button class="action-btn" style="background:#e6f7ee;color:#10b981;">Approve</button>
+                        <button class="action-btn" style="background:#fde8e8;color:#e74c3c;">Reject</button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-label="Applicant">
+                      <div class="user-cell">
+                        <div class="user-avatar">RJ</div>
+                        <div class="user-meta">
+                          <strong>Robert Johnson</strong>
+                          <span>robert.j@email.com</span>
+                        </div>
+                      </div>
+                    </td>
+                    <td data-label="Service">Passport Renewal</td>
+                    <td data-label="ID">#PAS-2024-0891</td>
+                    <td data-label="Date">9 Jun 2026</td>
+                    <td data-label="Priority"><span class="status-badge active" style="font-size:11px;">Medium</span></td>
+                    <td data-label="Action">
+                      <div style="display:flex;gap:6px;">
+                        <button class="action-btn" style="background:#e6f7ee;color:#10b981;">Approve</button>
+                        <button class="action-btn" style="background:#fde8e8;color:#e74c3c;">Reject</button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-label="Applicant">
+                      <div class="user-cell">
+                        <div class="user-avatar">KT</div>
+                        <div class="user-meta">
+                          <strong>Kevin Thompson</strong>
+                          <span>kevin.t@email.com</span>
+                        </div>
+                      </div>
+                    </td>
+                    <td data-label="Service">Business License</td>
+                    <td data-label="ID">#BL-2024-025</td>
+                    <td data-label="Date">8 Jun 2026</td>
+                    <td data-label="Priority"><span class="status-badge pending" style="font-size:11px;">High</span></td>
+                    <td data-label="Action">
+                      <div style="display:flex;gap:6px;">
+                        <button class="action-btn" style="background:#e6f7ee;color:#10b981;">Approve</button>
+                        <button class="action-btn" style="background:#fde8e8;color:#e74c3c;">Reject</button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-label="Applicant">
+                      <div class="user-cell">
+                        <div class="user-avatar">MP</div>
+                        <div class="user-meta">
+                          <strong>Maria Patel</strong>
+                          <span>maria.p@email.com</span>
+                        </div>
+                      </div>
+                    </td>
+                    <td data-label="Service">Tax Filing</td>
+                    <td data-label="ID">#TAX-2024-0651</td>
+                    <td data-label="Date">5 Jun 2026</td>
+                    <td data-label="Priority"><span class="status-badge inactive" style="font-size:11px;">Low</span></td>
+                    <td data-label="Action">
+                      <div style="display:flex;gap:6px;">
+                        <button class="action-btn" style="background:#e6f7ee;color:#10b981;">Approve</button>
+                        <button class="action-btn" style="background:#fde8e8;color:#e74c3c;">Reject</button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-label="Applicant">
+                      <div class="user-cell">
+                        <div class="user-avatar gold">AL</div>
+                        <div class="user-meta">
+                          <strong>Alice Liu</strong>
+                          <span>alice.l@email.com</span>
+                        </div>
+                      </div>
+                    </td>
+                    <td data-label="Service">Visa Application</td>
+                    <td data-label="ID">#VIS-2024-0335</td>
+                    <td data-label="Date">4 Jun 2026</td>
+                    <td data-label="Priority"><span class="status-badge active" style="font-size:11px;">Medium</span></td>
+                    <td data-label="Action">
+                      <div style="display:flex;gap:6px;">
+                        <button class="action-btn" style="background:#e6f7ee;color:#10b981;">Approve</button>
+                        <button class="action-btn" style="background:#fde8e8;color:#e74c3c;">Reject</button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-label="Applicant">
+                      <div class="user-cell">
+                        <div class="user-avatar">DC</div>
+                        <div class="user-meta">
+                          <strong>David Chen</strong>
+                          <span>david.c@email.com</span>
+                        </div>
+                      </div>
+                    </td>
+                    <td data-label="Service">ID Card Renewal</td>
+                    <td data-label="ID">#IDC-2024-0178</td>
+                    <td data-label="Date">3 Jun 2026</td>
+                    <td data-label="Priority"><span class="status-badge pending" style="font-size:11px;">High</span></td>
+                    <td data-label="Action">
+                      <div style="display:flex;gap:6px;">
+                        <button class="action-btn" style="background:#e6f7ee;color:#10b981;">Approve</button>
+                        <button class="action-btn" style="background:#fde8e8;color:#e74c3c;">Reject</button>
+                      </div>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recently Approved -->
+        <div class="dashboard-card">
+          <div class="card-header">
+            <h3>Recently Approved</h3>
+            <a href="#">View All</a>
+          </div>
+          <div class="card-body">
+            <ul class="activity-list">
+              <li>
+                <div class="activity-icon green"><i class="fas fa-check-circle"></i></div>
+                <div class="activity-info">
+                  <p><strong>Passport Application</strong> approved for Sarah Johnson</p>
+                  <span>Approved 2 hours ago by Admin</span>
+                </div>
+              </li>
+              <li>
+                <div class="activity-icon green"><i class="fas fa-check-circle"></i></div>
+                <div class="activity-info">
+                  <p><strong>Property Tax Payment</strong> approved for Maria Patel</p>
+                  <span>Approved 1 day ago by Admin</span>
+                </div>
+              </li>
+              <li>
+                <div class="activity-icon green"><i class="fas fa-check-circle"></i></div>
+                <div class="activity-info">
+                  <p><strong>Visa Renewal</strong> approved for David Chen</p>
+                  <span>Approved 3 days ago by Admin</span>
+                </div>
+              </li>
+              <li>
+                <div class="activity-icon green"><i class="fas fa-check-circle"></i></div>
+                <div class="activity-info">
+                  <p><strong>National ID Renewal</strong> approved for Alice Liu</p>
+                  <span>Approved 5 days ago by Admin</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

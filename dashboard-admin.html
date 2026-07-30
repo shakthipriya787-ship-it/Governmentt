@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - GovServices</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/webp" href="images/stackly logo.webp">
+</head>
+<body class="dashboard-body">
+
+  <div class="sidebar-overlay"></div>
+
+  <div class="dashboard-layout">
+
+    <!-- ===== SIDEBAR ===== -->
+    <aside class="dashboard-sidebar">
+      <div class="sidebar-header">
+        <a href="index.html" class="logo">
+          <img src="images/stackly logo.webp" alt="GovServices" style="height:60px;width:auto;">
+          
+        </a>
+      </div>
+
+      <div class="sidebar-user">
+        <div class="avatar display-avatar"></div>
+        <div class="user-info">
+          <h4 class="display-name"></h4>
+          <span class="display-role"></span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-label">Main</div>
+        <a href="dashboard-admin.html"><i class="fas fa-th-large"></i> Dashboard</a>
+        <a href="manage-users.html"><i class="fas fa-users"></i> Manage Users</a>
+        <a href="applications.html"><i class="fas fa-file-alt"></i> Applications</a>
+        <a href="approvals.html"><i class="fas fa-check-circle"></i> Approvals</a>
+        <a href="settings.html"><i class="fas fa-cog"></i> Settings</a>
+        <div class="nav-label">Reports</div>
+        <a href="analytics.html"><i class="fas fa-chart-bar"></i> Analytics</a>
+        
+      </nav>
+
+      <div class="sidebar-footer">
+        <a href="#" class="logout-link"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </div>
+    </aside>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <div class="dashboard-main">
+
+      <!-- Top Bar -->
+      <div class="dashboard-topbar">
+        <div style="display:flex;align-items:center;gap:15px;">
+          <button class="toggle-sidebar"><i class="fas fa-bars"></i></button>
+          <h1 class="page-title">Admin Dashboard</h1>
+        </div>
+      </div>
+
+      <!-- Content -->
+      <div class="dashboard-content">
+
+        <!-- Stat Cards -->
+        <div class="stat-cards">
+          <div class="stat-card">
+            <div class="stat-icon blue"><i class="fas fa-users"></i></div>
+            <div class="stat-info">
+              <h3>2,847</h3>
+              <p>Total Users</p>
+              <span class="stat-change up">+124 this month</span>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon orange"><i class="fas fa-clock"></i></div>
+            <div class="stat-info">
+              <h3>18</h3>
+              <p>Pending Approvals</p>
+              <span class="stat-change down">+5 this week</span>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon green"><i class="fas fa-check-circle"></i></div>
+            <div class="stat-info">
+              <h3>156</h3>
+              <p>Approved This Month</p>
+              <span class="stat-change up">+12%</span>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon red"><i class="fas fa-exclamation-triangle"></i></div>
+            <div class="stat-info">
+              <h3>4</h3>
+              <p>Open Tickets</p>
+              <span class="stat-change down">+2 today</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="dashboard-grid-2">
+          <!-- Recent Activity -->
+          <div class="dashboard-card">
+            <div class="card-header">
+              <h3>Recent Activity</h3>
+              <a href="#">View All</a>
+            </div>
+            <div class="card-body">
+              <ul class="activity-list">
+                <li>
+                  <div class="activity-icon green"><i class="fas fa-user-plus"></i></div>
+                  <div class="activity-info">
+                    <p><strong>Sarah Johnson</strong> registered a new account</p>
+                    <span>15 minutes ago</span>
+                  </div>
+                </li>
+                <li>
+                  <div class="activity-icon blue"><i class="fas fa-file-alt"></i></div>
+                  <div class="activity-info">
+                    <p><strong>Passport Application</strong> submitted by Mark Wilson</p>
+                    <span>1 hour ago</span>
+                  </div>
+                </li>
+                <li>
+                  <div class="activity-icon orange"><i class="fas fa-check"></i></div>
+                  <div class="activity-info">
+                    <p>Admin <strong>approved</strong> Business License #BL-2024-021</p>
+                    <span>3 hours ago</span>
+                  </div>
+                </li>
+                <li>
+                  <div class="activity-icon red"><i class="fas fa-exclamation"></i></div>
+                  <div class="activity-info">
+                    <p><strong>Support ticket</strong> #TKT-1042 requires attention</p>
+                    <span>5 hours ago</span>
+                  </div>
+                </li>
+                <li>
+                  <div class="activity-icon green"><i class="fas fa-check-circle"></i></div>
+                  <div class="activity-info">
+                    <p>System <strong>backup completed</strong> successfully</p>
+                    <span>8 hours ago</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Quick Stats -->
+          <div class="dashboard-card">
+            <div class="card-header">
+              <h3>Service Overview</h3>
+              <a href="#">Details</a>
+            </div>
+            <div class="card-body">
+              <div class="quick-links-grid">
+                <a href="#" class="quick-link-item">
+                  <i class="fas fa-passport"></i>
+                  <span>Passport</span>
+                </a>
+                <a href="#" class="quick-link-item">
+                  <i class="fas fa-id-card"></i>
+                  <span>ID Cards</span>
+                </a>
+                <a href="#" class="quick-link-item">
+                  <i class="fas fa-file-invoice"></i>
+                  <span>Tax Filing</span>
+                </a>
+                <a href="#" class="quick-link-item">
+                  <i class="fas fa-home"></i>
+                  <span>Housing</span>
+                </a>
+                <a href="#" class="quick-link-item">
+                  <i class="fas fa-baby"></i>
+                  <span>Birth Cert</span>
+                </a>
+                <a href="#" class="quick-link-item">
+                  <i class="fas fa-plane"></i>
+                  <span>Visa</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Users Table -->
+        <div class="dashboard-card">
+          <div class="card-header">
+            <h3>Recent Users</h3>
+            <a href="#">Manage Users</a>
+          </div>
+          <div class="card-body" style="padding:0;">
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>User</th>
+                    <th>Email</th>
+                    <th>Role</th>
+                    <th>Status</th>
+                    <th>Joined</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td data-label="User">
+                      <div class="user-cell">
+                        <div class="user-avatar">SJ</div>
+                        <div class="user-meta">
+                          <strong>Sarah Johnson</strong>
+                          <span>sarah.j@email.com</span>
+                        </div>
+                      </div>
+                    </td>
+                    <td data-label="Email">sarah.j@email.com</td>
+                    <td data-label="Role">User</td>
+                    <td data-label="Status"><span class="status-badge active">Active</span></td>
+                    <td data-label="Joined">Today</td>
+                    <td data-label="Action"><button class="action-btn">Edit</button></td>
+                  </tr>
+                  <tr>
+                    <td data-label="User">
+                      <div class="user-cell">
+                        <div class="user-avatar gold">MW</div>
+                        <div class="user-meta">
+                          <strong>Mark Wilson</strong>
+                          <span>mark.w@email.com</span>
+                        </div>
+                      </div>
+                    </td>
+                    <td data-label="Email">mark.w@email.com</td>
+                    <td data-label="Role">User</td>
+                    <td data-label="Status"><span class="status-badge pending">Pending</span></td>
+                    <td data-label="Joined">Yesterday</td>
+                    <td data-label="Action"><button class="action-btn">Edit</button></td>
+                  </tr>
+                  <tr>
+                    <td data-label="User">
+                      <div class="user-cell">
+                        <div class="user-avatar">EM</div>
+                        <div class="user-meta">
+                          <strong>Emily Martinez</strong>
+                          <span>emily.m@email.com</span>
+                        </div>
+                      </div>
+                    </td>
+                    <td data-label="Email">emily.m@email.com</td>
+                    <td data-label="Role">Admin</td>
+                    <td data-label="Status"><span class="status-badge active">Active</span></td>
+                    <td data-label="Joined">3 days ago</td>
+                    <td data-label="Action"><button class="action-btn">Edit</button></td>
+                  </tr>
+                  <tr>
+                    <td data-label="User">
+                      <div class="user-cell">
+                        <div class="user-avatar">DC</div>
+                        <div class="user-meta">
+                          <strong>David Chen</strong>
+                          <span>david.c@email.com</span>
+                        </div>
+                      </div>
+                    </td>
+                    <td data-label="Email">david.c@email.com</td>
+                    <td data-label="Role">User</td>
+                    <td data-label="Status"><span class="status-badge inactive">Inactive</span></td>
+                    <td data-label="Joined">1 week ago</td>
+                    <td data-label="Action"><button class="action-btn">Edit</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

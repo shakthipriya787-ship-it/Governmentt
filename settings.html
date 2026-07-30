@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings - GovServices Admin</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/webp" href="images/stackly logo.webp">
+</head>
+<body class="dashboard-body">
+
+  <div class="sidebar-overlay"></div>
+
+  <div class="dashboard-layout">
+
+    <aside class="dashboard-sidebar">
+      <div class="sidebar-header">
+        <a href="index.html" class="logo">
+          <img src="images/stackly logo.webp" alt="GovServices" style="height:60px;width:auto;">
+          
+        </a>
+      </div>
+
+      <div class="sidebar-user">
+        <div class="avatar display-avatar"></div>
+        <div class="user-info">
+          <h4 class="display-name"></h4>
+          <span class="display-role"></span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-label">Main</div>
+        <a href="dashboard-admin.html"><i class="fas fa-th-large"></i> Dashboard</a>
+        <a href="manage-users.html"><i class="fas fa-users"></i> Manage Users</a>
+        <a href="applications.html"><i class="fas fa-file-alt"></i> Applications</a>
+        <a href="approvals.html"><i class="fas fa-check-circle"></i> Approvals</a>
+        <a href="settings.html" class="active"><i class="fas fa-cog"></i> Settings</a>
+        <div class="nav-label">Reports</div>
+        <a href="analytics.html"><i class="fas fa-chart-bar"></i> Analytics</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <a href="#" class="logout-link"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </div>
+    </aside>
+
+    <div class="dashboard-main">
+
+      <div class="dashboard-topbar">
+        <div style="display:flex;align-items:center;gap:15px;">
+          <button class="toggle-sidebar"><i class="fas fa-bars"></i></button>
+          <h1 class="page-title">Settings</h1>
+        </div>
+        <div class="topbar-right">
+          <div class="notification-icon">
+            <i class="fas fa-bell"></i>
+            <span class="badge">7</span>
+          </div>
+          <div class="user-dropdown">
+            <div class="avatar-sm display-avatar"></div>
+            <span class="display-name"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dashboard-content">
+
+        <div class="settings-tabs">
+          <button class="settings-tab active">General</button>
+          <button class="settings-tab">Security</button>
+          <button class="settings-tab">Email</button>
+          <button class="settings-tab">System</button>
+        </div>
+
+        <div class="settings-layout">
+
+          <div>
+            <!-- General Settings -->
+            <div class="dashboard-card">
+              <div class="card-header">
+                <h3>General Settings</h3>
+              </div>
+              <div class="card-body">
+                <div class="form-group">
+                  <label>Portal Name</label>
+                  <input type="text" value="GovServices Portal" style="width:100%;padding:12px 15px;border:2px solid #e5e7eb;border-radius:10px;font-size:14px;outline:none;">
+                </div>
+                <div class="form-grid-2">
+                  <div class="form-group">
+                    <label>Portal URL</label>
+                    <input type="text" value="https://govservices.gov" style="width:100%;padding:12px 15px;border:2px solid #e5e7eb;border-radius:10px;font-size:14px;outline:none;">
+                  </div>
+                  <div class="form-group">
+                    <label>Support Email</label>
+                    <input type="email" value="support@govservices.gov" style="width:100%;padding:12px 15px;border:2px solid #e5e7eb;border-radius:10px;font-size:14px;outline:none;">
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label>Portal Description</label>
+                  <textarea style="width:100%;padding:12px 15px;border:2px solid #e5e7eb;border-radius:10px;font-size:14px;outline:none;height:100px;font-family:inherit;resize:vertical;">A unified government services portal for citizens to access public services online.</textarea>
+                </div>
+                <div class="form-actions-right">
+                  <button class="btn-primary-sm">Save Changes</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Maintenance Mode -->
+            <div class="dashboard-card">
+              <div class="card-header">
+                <h3>Maintenance Mode</h3>
+              </div>
+              <div class="card-body">
+                <div class="toggle-row">
+                  <div class="toggle-text">
+                    <h4>Enable Maintenance Mode</h4>
+                    <p>Temporarily disable access to the portal for maintenance.</p>
+                  </div>
+                  <label class="toggle-switch">
+                    <input type="checkbox">
+                    <span class="toggle-slider"></span>
+                  </label>
+                </div>
+                <div class="form-group" style="margin-bottom:0;">
+                  <label>Maintenance Message</label>
+                  <textarea style="width:100%;padding:12px 15px;border:2px solid #e5e7eb;border-radius:10px;font-size:14px;outline:none;height:80px;font-family:inherit;resize:vertical;">We are currently performing scheduled maintenance. Please check back shortly.</textarea>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <!-- Admin Profile -->
+            <div class="dashboard-card">
+              <div class="card-header">
+                <h3>Admin Profile</h3>
+              </div>
+              <div class="card-body" style="text-align:center;">
+                <div class="card-avatar display-avatar"></div>
+                <h3 style="font-size:16px;color:var(--primary);margin-bottom:2px;" class="display-name"></h3>
+                <p style="font-size:13px;color:var(--text-light);margin-bottom:15px;" class="display-role"></p>
+                <button class="profile-btn"><i class="fas fa-user-edit"></i> Edit Profile</button>
+                <button class="profile-btn"><i class="fas fa-key"></i> Change Password</button>
+              </div>
+            </div>
+
+            <!-- Quick Stats -->
+            <div class="dashboard-card">
+              <div class="card-header">
+                <h3>System Health</h3>
+              </div>
+              <div class="card-body">
+                <div class="progress-item">
+                  <div class="progress-header">
+                    <span class="progress-label">Server Uptime</span>
+                    <span class="progress-value" style="color:#10b981;">99.9%</span>
+                  </div>
+                  <div class="progress-bar">
+                    <div class="progress-fill" style="width:99.9%;background:#10b981;"></div>
+                  </div>
+                </div>
+                <div class="progress-item">
+                  <div class="progress-header">
+                    <span class="progress-label">Database Load</span>
+                    <span class="progress-value" style="color:#10b981;">23%</span>
+                  </div>
+                  <div class="progress-bar">
+                    <div class="progress-fill" style="width:23%;background:#10b981;"></div>
+                  </div>
+                </div>
+                <div class="progress-item">
+                  <div class="progress-header">
+                    <span class="progress-label">Storage Used</span>
+                    <span class="progress-value" style="color:#f59e0b;">67%</span>
+                  </div>
+                  <div class="progress-bar">
+                    <div class="progress-fill" style="width:67%;background:#f59e0b;"></div>
+                  </div>
+                </div>
+                <div class="progress-item">
+                  <div class="progress-header">
+                    <span class="progress-label">Memory Usage</span>
+                    <span class="progress-value" style="color:#e74c3c;">82%</span>
+                  </div>
+                  <div class="progress-bar">
+                    <div class="progress-fill" style="width:82%;background:#e74c3c;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

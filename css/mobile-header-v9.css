@@ -1,0 +1,130 @@
+/* Cache-safe mobile header correction. Loaded after style.css. */
+@media (max-width: 768px) {
+  html,
+  body.site-header-page {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  body.site-header-page {
+    padding-top: 76px !important;
+  }
+
+  body.site-header-page > .navbar {
+    position: fixed !important;
+    inset: 0 0 auto 0 !important;
+    width: 100% !important;
+    height: 76px !important;
+    margin: 0 !important;
+    z-index: 10000 !important;
+    transform: none !important;
+    overflow: visible !important;
+  }
+
+  body.site-header-page > .navbar > .container {
+    display: flex !important;
+    flex-flow: row nowrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 76px !important;
+    min-height: 76px !important;
+    margin: 0 !important;
+    padding: 4px 16px !important;
+    overflow: visible !important;
+  }
+
+  body.site-header-page .navbar .logo {
+    flex: 0 1 auto !important;
+    min-width: 0 !important;
+    max-width: calc(100% - 60px) !important;
+  }
+
+  body.site-header-page .navbar .logo img {
+    display: block !important;
+    width: auto !important;
+    height: 54px !important;
+    max-width: 170px !important;
+    object-fit: contain !important;
+  }
+
+  body.site-header-page .hamburger {
+    display: flex !important;
+    flex: 0 0 44px !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 44px !important;
+    min-width: 44px !important;
+    max-width: 44px !important;
+    height: 44px !important;
+    margin: 0 0 0 12px !important;
+    padding: 0 !important;
+    position: relative !important;
+    inset: auto !important;
+    gap: 5px !important;
+    background: transparent !important;
+    border: 0 !important;
+    overflow: visible !important;
+    transform: none !important;
+    z-index: 10002 !important;
+  }
+
+  body.site-header-page .hamburger span {
+    display: block !important;
+    flex: 0 0 3px !important;
+    width: 28px !important;
+    min-width: 28px !important;
+    max-width: 28px !important;
+    height: 3px !important;
+    margin: 0 !important;
+    background: #1a3a5c !important;
+    border-radius: 3px !important;
+    opacity: 1;
+  }
+
+  body.site-header-page .hamburger.open span:nth-child(1) {
+    transform: rotate(45deg) translate(6px, 6px) !important;
+  }
+
+  body.site-header-page .hamburger.open span:nth-child(2) {
+    opacity: 0 !important;
+  }
+
+  body.site-header-page .hamburger.open span:nth-child(3) {
+    transform: rotate(-45deg) translate(6px, -6px) !important;
+  }
+
+  body.site-header-page .nav-links {
+    position: fixed !important;
+    inset: 76px 0 0 0 !important;
+    width: 100% !important;
+    height: calc(100dvh - 76px) !important;
+    margin: 0 !important;
+    padding: 20px 16px 32px !important;
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+    flex-direction: column !important;
+    flex-wrap: nowrap !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
+    background: #fff !important;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  body.site-header-page .nav-links li {
+    width: 100% !important;
+    flex: 0 0 auto !important;
+    text-align: center !important;
+  }
+
+  body.site-header-page .nav-links li a {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: auto !important;
+    min-width: 170px !important;
+  }
+}

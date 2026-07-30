@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Users - GovServices Admin</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/webp" href="images/stackly logo.webp">
+</head>
+<body class="dashboard-body">
+
+  <div class="sidebar-overlay"></div>
+
+  <div class="dashboard-layout">
+
+    <aside class="dashboard-sidebar">
+      <div class="sidebar-header">
+        <a href="index.html" class="logo">
+          <img src="images/stackly logo.webp" alt="GovServices" style="height:60px;width:auto;">
+         
+        </a>
+      </div>
+
+      <div class="sidebar-user">
+        <div class="avatar display-avatar"></div>
+        <div class="user-info">
+          <h4 class="display-name"></h4>
+          <span class="display-role"></span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-label">Main</div>
+        <a href="dashboard-admin.html"><i class="fas fa-th-large"></i> Dashboard</a>
+        <a href="manage-users.html" class="active"><i class="fas fa-users"></i> Manage Users</a>
+        <a href="applications.html"><i class="fas fa-file-alt"></i> Applications</a>
+        <a href="approvals.html"><i class="fas fa-check-circle"></i> Approvals</a>
+        <a href="settings.html"><i class="fas fa-cog"></i> Settings</a>
+        <div class="nav-label">Reports</div>
+        <a href="analytics.html"><i class="fas fa-chart-bar"></i> Analytics</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <a href="#" class="logout-link"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </div>
+    </aside>
+
+    <div class="dashboard-main">
+
+      <div class="dashboard-topbar">
+        <div style="display:flex;align-items:center;gap:15px;">
+          <button class="toggle-sidebar"><i class="fas fa-bars"></i></button>
+          <h1 class="page-title">Manage Users</h1>
+        </div>
+        <div class="topbar-right">
+          <div class="notification-icon">
+            <i class="fas fa-bell"></i>
+            <span class="badge">7</span>
+          </div>
+          <div class="user-dropdown">
+            <div class="avatar-sm display-avatar"></div>
+            <span class="display-name"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dashboard-content">
+
+        <div class="page-header-row">
+          <div>
+            <h2>All Users</h2>
+            <p>Manage registered citizens and administrators.</p>
+          </div>
+          <div class="page-actions">
+            <div class="search-wrap">
+              <input type="text" placeholder="Search users..." class="search-input">
+              <i class="fas fa-search search-icon"></i>
+            </div>
+            <button class="btn-primary-action"><i class="fas fa-user-plus"></i> Add User</button>
+          </div>
+        </div>
+
+        <div class="stat-mini-grid">
+          <div class="stat-mini-card">
+            <div class="stat-mini-value" style="color:var(--primary);">2,847</div>
+            <div class="stat-mini-label">Total Users</div>
+            <span class="stat-change up" style="font-size:12px;font-weight:600;display:block;margin-top:4px;">+124 this month</span>
+          </div>
+          <div class="stat-mini-card">
+            <div class="stat-mini-value" style="color:#10b981;">2,412</div>
+            <div class="stat-mini-label">Active</div>
+            <span class="stat-change up" style="font-size:12px;font-weight:600;display:block;margin-top:4px;">+98 this month</span>
+          </div>
+          <div class="stat-mini-card">
+            <div class="stat-mini-value" style="color:#f59e0b;">289</div>
+            <div class="stat-mini-label">Pending Verification</div>
+            <span class="stat-change down" style="font-size:12px;font-weight:600;display:block;margin-top:4px;">+15 this week</span>
+          </div>
+          <div class="stat-mini-card">
+            <div class="stat-mini-value" style="color:#e74c3c;">146</div>
+            <div class="stat-mini-label">Suspended</div>
+            <span class="stat-change down" style="font-size:12px;font-weight:600;display:block;margin-top:4px;">+3 this week</span>
+          </div>
+        </div>
+
+        <div class="filter-btns">
+          <button class="filter-btn active">All</button>
+          <button class="filter-btn">Active</button>
+          <button class="filter-btn">Pending</button>
+          <button class="filter-btn">Inactive</button>
+          <button class="filter-btn">Admins</button>
+        </div>
+
+        <div class="dashboard-card">
+          <div class="card-body" style="padding:0;">
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>User</th>
+                    <th>Email</th>
+                    <th>Role</th>
+                    <th>Status</th>
+                    <th>Joined</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td data-label="User">
+                      <div class="user-cell">
+                        <div class="user-avatar">SJ</div>
+                        <div class="user-meta">
+                          <strong>Sarah Johnson</strong>
+                          <span>sarah.j@email.com</span>
+                        </div>
+                      </div>
+                    </td>
+                    <td data-label="Email">sarah.j@email.com</td>
+                    <td data-label="Role">User</td>
+                    <td data-label="Status"><span class="status-badge active">Active</span></td>
+                    <td data-label="Joined">Today</td>
+                    <td data-label="Action"><button class="action-btn">Edit</button></td>
+                  </tr>
+                  <tr>
+                    <td data-label="User">
+                      <div class="user-cell">
+                        <div class="user-avatar gold">MW</div>
+                        <div class="user-meta">
+                          <strong>Mark Wilson</strong>
+                          <span>mark.w@email.com</span>
+                        </div>
+                      </div>
+                    </td>
+                    <td data-label="Email">mark.w@email.com</td>
+                    <td data-label="Role">User</td>
+                    <td data-label="Status"><span class="status-badge pending">Pending</span></td>
+                    <td data-label="Joined">Yesterday</td>
+                    <td data-label="Action"><button class="action-btn">Edit</button></td>
+                  </tr>
+                  <tr>
+                    <td data-label="User">
+                      <div class="user-cell">
+                        <div class="user-avatar">EM</div>
+                        <div class="user-meta">
+                          <strong>Emily Martinez</strong>
+                          <span>emily.m@email.com</span>
+                        </div>
+                      </div>
+                    </td>
+                    <td data-label="Email">emily.m@email.com</td>
+                    <td data-label="Role">Admin</td>
+                    <td data-label="Status"><span class="status-badge active">Active</span></td>
+                    <td data-label="Joined">3 days ago</td>
+                    <td data-label="Action"><button class="action-btn">Edit</button></td>
+                  </tr>
+                  <tr>
+                    <td data-label="User">
+                      <div class="user-cell">
+                        <div class="user-avatar">DC</div>
+                        <div class="user-meta">
+                          <strong>David Chen</strong>
+                          <span>david.c@email.com</span>
+                        </div>
+                      </div>
+                    </td>
+                    <td data-label="Email">david.c@email.com</td>
+                    <td data-label="Role">User</td>
+                    <td data-label="Status"><span class="status-badge inactive">Inactive</span></td>
+                    <td data-label="Joined">1 week ago</td>
+                    <td data-label="Action"><button class="action-btn">Edit</button></td>
+                  </tr>
+                  <tr>
+                    <td data-label="User">
+                      <div class="user-cell">
+                        <div class="user-avatar">AL</div>
+                        <div class="user-meta">
+                          <strong>Alice Liu</strong>
+                          <span>alice.l@email.com</span>
+                        </div>
+                      </div>
+                    </td>
+                    <td data-label="Email">alice.l@email.com</td>
+                    <td data-label="Role">User</td>
+                    <td data-label="Status"><span class="status-badge active">Active</span></td>
+                    <td data-label="Joined">2 weeks ago</td>
+                    <td data-label="Action"><button class="action-btn">Edit</button></td>
+                  </tr>
+                  <tr>
+                    <td data-label="User">
+                      <div class="user-cell">
+                        <div class="user-avatar gold">RJ</div>
+                        <div class="user-meta">
+                          <strong>Robert Johnson</strong>
+                          <span>robert.j@email.com</span>
+                        </div>
+                      </div>
+                    </td>
+                    <td data-label="Email">robert.j@email.com</td>
+                    <td data-label="Role">User</td>
+                    <td data-label="Status"><span class="status-badge pending">Pending</span></td>
+                    <td data-label="Joined">2 weeks ago</td>
+                    <td data-label="Action"><button class="action-btn">Edit</button></td>
+                  </tr>
+                  <tr>
+                    <td data-label="User">
+                      <div class="user-cell">
+                        <div class="user-avatar">MP</div>
+                        <div class="user-meta">
+                          <strong>Maria Patel</strong>
+                          <span>maria.p@email.com</span>
+                        </div>
+                      </div>
+                    </td>
+                    <td data-label="Email">maria.p@email.com</td>
+                    <td data-label="Role">User</td>
+                    <td data-label="Status"><span class="status-badge active">Active</span></td>
+                    <td data-label="Joined">3 weeks ago</td>
+                    <td data-label="Action"><button class="action-btn">Edit</button></td>
+                  </tr>
+                  <tr>
+                    <td data-label="User">
+                      <div class="user-cell">
+                        <div class="user-avatar">KT</div>
+                        <div class="user-meta">
+                          <strong>Kevin Thompson</strong>
+                          <span>kevin.t@email.com</span>
+                        </div>
+                      </div>
+                    </td>
+                    <td data-label="Email">kevin.t@email.com</td>
+                    <td data-label="Role">Admin</td>
+                    <td data-label="Status"><span class="status-badge inactive">Inactive</span></td>
+                    <td data-label="Joined">1 month ago</td>
+                    <td data-label="Action"><button class="action-btn">Edit</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px;">
+          <span class="pagination-info">Showing 1-8 of 2,847 users</span>
+          <div class="pagination" style="margin-top:0;">
+            <button class="page-btn nav">&laquo;</button>
+            <button class="page-btn active">1</button>
+            <button class="page-btn">2</button>
+            <button class="page-btn">3</button>
+            <button class="page-btn nav">&raquo;</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

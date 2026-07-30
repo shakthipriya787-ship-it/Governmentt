@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notifications - GovServices</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/webp" href="images/stackly logo.webp">
+</head>
+<body class="dashboard-body">
+
+  <div class="sidebar-overlay"></div>
+
+  <div class="dashboard-layout">
+
+    <aside class="dashboard-sidebar">
+      <div class="sidebar-header">
+        <a href="index.html" class="logo">
+          <img src="images/stackly logo.webp" alt="GovServices" style="height:60px;width:auto;">
+        </a>
+      </div>
+
+      <div class="sidebar-user">
+        <div class="avatar display-avatar"></div>
+        <div class="user-info">
+          <h4 class="display-name"></h4>
+          <span class="display-role"></span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-label">Main</div>
+        <a href="dashboard-user.html"><i class="fas fa-th-large"></i> Dashboard</a>
+        <a href="my-applications.html"><i class="fas fa-file-alt"></i> My Applications</a>
+        <a href="service-history.html"><i class="fas fa-clock"></i> Service History</a>
+        <a href="my-profile.html"><i class="fas fa-user"></i> My Profile</a>
+        <a href="notifications.html" class="active"><i class="fas fa-bell"></i> Notifications</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <a href="#" class="logout-link"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </div>
+    </aside>
+
+    <div class="dashboard-main">
+
+      <div class="dashboard-topbar">
+        <div style="display:flex;align-items:center;gap:15px;">
+          <button class="toggle-sidebar"><i class="fas fa-bars"></i></button>
+          <h1 class="page-title">Notifications</h1>
+        </div>
+        <div class="topbar-right">
+          <div class="notification-icon">
+            <i class="fas fa-bell"></i>
+            <span class="badge">3</span>
+          </div>
+          <div class="user-dropdown">
+            <div class="avatar-sm display-avatar"></div>
+            <span class="display-name"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dashboard-content">
+
+        <div class="page-header-row">
+          <div>
+            <h2>Notifications</h2>
+            <p>Stay updated with your applications and government announcements.</p>
+          </div>
+          <div class="page-actions">
+            <button class="btn-primary-action"><i class="fas fa-check-double"></i> Mark All Read</button>
+            <button class="btn-outline-sm"><i class="fas fa-cog"></i> Settings</button>
+          </div>
+        </div>
+
+        <div class="filter-btns">
+          <button class="filter-btn active">All</button>
+          <button class="filter-btn">Unread</button>
+          <button class="filter-btn">Applications</button>
+          <button class="filter-btn">Announcements</button>
+          <button class="filter-btn">Alerts</button>
+        </div>
+
+        <!-- Today -->
+        <div style="margin-bottom:8px;">
+          <span class="notif-section-label">Today</span>
+        </div>
+
+        <div class="dashboard-card" style="border-left:4px solid var(--secondary);">
+          <div class="card-body" style="display:flex;gap:15px;align-items:flex-start;">
+            <div style="width:40px;height:40px;border-radius:50%;background:#e6f7ee;display:flex;align-items:center;justify-content:center;font-size:18px;color:#10b981;flex-shrink:0;"><i class="fas fa-check"></i></div>
+            <div style="flex:1;">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;">
+                <div>
+                  <p style="font-size:14px;font-weight:600;color:var(--text-dark);">Passport Application Approved</p>
+                  <p style="font-size:13px;color:var(--text-light);margin-top:2px;">Your passport application #PAS-2024-0842 has been approved. You can now download your digital passport.</p>
+                </div>
+                <span style="font-size:12px;color:var(--text-light);white-space:nowrap;">2 hours ago</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="dashboard-card" style="border-left:4px solid #1a73e8;">
+          <div class="card-body" style="display:flex;gap:15px;align-items:flex-start;">
+            <div style="width:40px;height:40px;border-radius:50%;background:#e8f0fe;display:flex;align-items:center;justify-content:center;font-size:18px;color:#1a73e8;flex-shrink:0;"><i class="fas fa-file-alt"></i></div>
+            <div style="flex:1;">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;">
+                <div>
+                  <p style="font-size:14px;font-weight:600;color:var(--text-dark);">Document Required: Birth Certificate</p>
+                  <p style="font-size:13px;color:var(--text-light);margin-top:2px;">Additional documents are required for your Birth Certificate request. Please upload within 7 days.</p>
+                </div>
+                <span style="font-size:12px;color:var(--text-light);white-space:nowrap;">Yesterday</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Yesterday -->
+        <div style="margin:20px 0 8px;">
+          <span style="font-size:13px;font-weight:600;color:var(--text-light);text-transform:uppercase;letter-spacing:0.5px;">Yesterday</span>
+        </div>
+
+        <div class="dashboard-card">
+          <div class="card-body" style="display:flex;gap:15px;align-items:flex-start;">
+            <div style="width:40px;height:40px;border-radius:50%;background:#fef3e6;display:flex;align-items:center;justify-content:center;font-size:18px;color:#f59e0b;flex-shrink:0;"><i class="fas fa-clock"></i></div>
+            <div style="flex:1;">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;">
+                <div>
+                  <p style="font-size:14px;font-weight:600;color:var(--text-dark);">Tax Filing Under Review</p>
+                  <p style="font-size:13px;color:var(--text-light);margin-top:2px;">Your tax filing #TAX-2024-0651 is now under review. You will be notified once the assessment is complete.</p>
+                </div>
+                <span style="font-size:12px;color:var(--text-light);white-space:nowrap;">Yesterday at 3:42 PM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="dashboard-card">
+          <div class="card-body" style="display:flex;gap:15px;align-items:flex-start;">
+            <div style="width:40px;height:40px;border-radius:50%;background:#fde8e8;display:flex;align-items:center;justify-content:center;font-size:18px;color:#e74c3c;flex-shrink:0;"><i class="fas fa-exclamation-triangle"></i></div>
+            <div style="flex:1;">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;">
+                <div>
+                  <p style="font-size:14px;font-weight:600;color:var(--text-dark);">Security Alert: Login from New Device</p>
+                  <p style="font-size:13px;color:var(--text-light);margin-top:2px;">A new login was detected from Chrome on Windows. If this wasn't you, please secure your account immediately.</p>
+                </div>
+                <span style="font-size:12px;color:var(--text-light);white-space:nowrap;">Yesterday at 9:15 AM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Earlier -->
+        <div style="margin:20px 0 8px;">
+          <span style="font-size:13px;font-weight:600;color:var(--text-light);text-transform:uppercase;letter-spacing:0.5px;">Earlier</span>
+        </div>
+
+        <div class="dashboard-card">
+          <div class="card-body" style="display:flex;gap:15px;align-items:flex-start;">
+            <div style="width:40px;height:40px;border-radius:50%;background:#e8f0fe;display:flex;align-items:center;justify-content:center;font-size:18px;color:#1a73e8;flex-shrink:0;"><i class="fas fa-bullhorn"></i></div>
+            <div style="flex:1;">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;">
+                <div>
+                  <p style="font-size:14px;font-weight:600;color:var(--text-dark);">New Digital Service Portal Launch</p>
+                  <p style="font-size:13px;color:var(--text-light);margin-top:2px;">The government has launched a new unified portal for all citizen services. Experience faster processing times.</p>
+                </div>
+                <span style="font-size:12px;color:var(--text-light);white-space:nowrap;">2 days ago</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="dashboard-card">
+          <div class="card-body" style="display:flex;gap:15px;align-items:flex-start;">
+            <div style="width:40px;height:40px;border-radius:50%;background:#e6f7ee;display:flex;align-items:center;justify-content:center;font-size:18px;color:#10b981;flex-shrink:0;"><i class="fas fa-check-circle"></i></div>
+            <div style="flex:1;">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;">
+                <div>
+                  <p style="font-size:14px;font-weight:600;color:var(--text-dark);">Visa Renewal Completed</p>
+                  <p style="font-size:13px;color:var(--text-light);margin-top:2px;">Your visa renewal #VIS-2024-0328 has been completed successfully. Your new visa is valid until 2028.</p>
+                </div>
+                <span style="font-size:12px;color:var(--text-light);white-space:nowrap;">5 days ago</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="dashboard-card">
+          <div class="card-body" style="display:flex;gap:15px;align-items:flex-start;">
+            <div style="width:40px;height:40px;border-radius:50%;background:#fde8e8;display:flex;align-items:center;justify-content:center;font-size:18px;color:#e74c3c;flex-shrink:0;"><i class="fas fa-times"></i></div>
+            <div style="flex:1;">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;">
+                <div>
+                  <p style="font-size:14px;font-weight:600;color:var(--text-dark);">Business License Requires Resubmission</p>
+                  <p style="font-size:13px;color:var(--text-light);margin-top:2px;">Your business license application requires corrections. Please review the feedback and resubmit.</p>
+                </div>
+                <span style="font-size:12px;color:var(--text-light);white-space:nowrap;">1 week ago</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="dashboard-card">
+          <div class="card-body" style="display:flex;gap:15px;align-items:flex-start;">
+            <div style="width:40px;height:40px;border-radius:50%;background:#fef3e6;display:flex;align-items:center;justify-content:center;font-size:18px;color:#f59e0b;flex-shrink:0;"><i class="fas fa-calendar-alt"></i></div>
+            <div style="flex:1;">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;">
+                <div>
+                  <p style="font-size:14px;font-weight:600;color:var(--text-dark);">Tax Return Filing Deadline Approaching</p>
+                  <p style="font-size:13px;color:var(--text-light);margin-top:2px;">Your tax return filing deadline is approaching in 5 days. Please complete your submission on time.</p>
+                </div>
+                <span style="font-size:12px;color:var(--text-light);white-space:nowrap;">1 week ago</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

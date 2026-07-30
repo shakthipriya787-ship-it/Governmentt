@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analytics - GovServices Admin</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/webp" href="images/stackly logo.webp">
+</head>
+<body class="dashboard-body">
+
+  <div class="sidebar-overlay"></div>
+
+  <div class="dashboard-layout">
+
+    <aside class="dashboard-sidebar">
+      <div class="sidebar-header">
+        <a href="index.html" class="logo">
+          <img src="images/stackly logo.webp" alt="GovServices" style="height:60px;width:auto;">
+         
+        </a>
+      </div>
+
+      <div class="sidebar-user">
+        <div class="avatar display-avatar"></div>
+        <div class="user-info">
+          <h4 class="display-name"></h4>
+          <span class="display-role"></span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-label">Main</div>
+        <a href="dashboard-admin.html"><i class="fas fa-th-large"></i> Dashboard</a>
+        <a href="manage-users.html"><i class="fas fa-users"></i> Manage Users</a>
+        <a href="applications.html"><i class="fas fa-file-alt"></i> Applications</a>
+        <a href="approvals.html"><i class="fas fa-check-circle"></i> Approvals</a>
+        <a href="settings.html"><i class="fas fa-cog"></i> Settings</a>
+        <div class="nav-label">Reports</div>
+        <a href="analytics.html" class="active"><i class="fas fa-chart-bar"></i> Analytics</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <a href="#" class="logout-link"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </div>
+    </aside>
+
+    <div class="dashboard-main">
+
+      <div class="dashboard-topbar">
+        <div style="display:flex;align-items:center;gap:15px;">
+          <button class="toggle-sidebar"><i class="fas fa-bars"></i></button>
+          <h1 class="page-title">Analytics</h1>
+        </div>
+        <div class="topbar-right">
+          <div class="notification-icon">
+            <i class="fas fa-bell"></i>
+            <span class="badge">7</span>
+          </div>
+          <div class="user-dropdown">
+            <div class="avatar-sm display-avatar"></div>
+            <span class="display-name"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dashboard-content">
+
+        <div class="page-header-row">
+          <div>
+            <h2>Analytics & Reports</h2>
+            <p>Track performance metrics and generate reports.</p>
+          </div>
+          <div class="page-actions">
+            <select style="padding:10px 15px;border:2px solid #e5e7eb;border-radius:10px;font-size:14px;outline:none;background:var(--white);color:var(--text-dark);">
+              <option>Last 7 Days</option>
+              <option>Last 30 Days</option>
+              <option>Last 3 Months</option>
+              <option>Last Year</option>
+            </select>
+            <button class="btn-primary-action"><i class="fas fa-download"></i> Export Report</button>
+          </div>
+        </div>
+
+        <!-- KPI Cards -->
+        <div class="stat-cards" style="margin-bottom:25px;">
+          <div class="stat-card">
+            <div class="stat-icon blue"><i class="fas fa-users"></i></div>
+            <div class="stat-info">
+              <h3>2,847</h3>
+              <p>Total Users</p>
+              <span class="stat-change up">+12.4% vs last period</span>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon green"><i class="fas fa-file-alt"></i></div>
+            <div class="stat-info">
+              <h3>156</h3>
+              <p>Applications</p>
+              <span class="stat-change up">+8.2% vs last period</span>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon orange"><i class="fas fa-check-circle"></i></div>
+            <div class="stat-info">
+              <h3>94%</h3>
+              <p>Approval Rate</p>
+              <span class="stat-change up">+2.1% vs last period</span>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon purple"><i class="fas fa-clock"></i></div>
+            <div class="stat-info">
+              <h3>2.4d</h3>
+              <p>Avg Processing Time</p>
+              <span class="stat-change down">-0.3d vs last period</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Charts Row -->
+        <div class="dashboard-grid-2" style="margin-bottom:25px;">
+          <!-- Monthly Applications Chart -->
+          <div class="dashboard-card">
+            <div class="card-header">
+              <h3>Monthly Applications</h3>
+              <span style="font-size:13px;color:var(--text-light);">Jan - Jun 2026</span>
+            </div>
+            <div class="card-body">
+              <div style="display:flex;align-items:flex-end;gap:10px;height:180px;padding-top:10px;">
+                <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;">
+                  <span style="font-size:11px;color:var(--text-light);">Jan</span>
+                  <div style="width:100%;background:var(--bg-light);border-radius:6px 6px 0 0;height:140px;position:relative;overflow:hidden;">
+                    <div style="position:absolute;bottom:0;width:100%;height:65%;background:linear-gradient(180deg,var(--primary-light),var(--primary));border-radius:6px 6px 0 0;transition:var(--transition);"></div>
+                  </div>
+                </div>
+                <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;">
+                  <span style="font-size:11px;color:var(--text-light);">Feb</span>
+                  <div style="width:100%;background:var(--bg-light);border-radius:6px 6px 0 0;height:140px;position:relative;overflow:hidden;">
+                    <div style="position:absolute;bottom:0;width:100%;height:70%;background:linear-gradient(180deg,var(--primary-light),var(--primary));border-radius:6px 6px 0 0;"></div>
+                  </div>
+                </div>
+                <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;">
+                  <span style="font-size:11px;color:var(--text-light);">Mar</span>
+                  <div style="width:100%;background:var(--bg-light);border-radius:6px 6px 0 0;height:140px;position:relative;overflow:hidden;">
+                    <div style="position:absolute;bottom:0;width:100%;height:55%;background:linear-gradient(180deg,var(--primary-light),var(--primary));border-radius:6px 6px 0 0;"></div>
+                  </div>
+                </div>
+                <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;">
+                  <span style="font-size:11px;color:var(--text-light);">Apr</span>
+                  <div style="width:100%;background:var(--bg-light);border-radius:6px 6px 0 0;height:140px;position:relative;overflow:hidden;">
+                    <div style="position:absolute;bottom:0;width:100%;height:80%;background:linear-gradient(180deg,var(--primary-light),var(--primary));border-radius:6px 6px 0 0;"></div>
+                  </div>
+                </div>
+                <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;">
+                  <span style="font-size:11px;color:var(--text-light);">May</span>
+                  <div style="width:100%;background:var(--bg-light);border-radius:6px 6px 0 0;height:140px;position:relative;overflow:hidden;">
+                    <div style="position:absolute;bottom:0;width:100%;height:75%;background:linear-gradient(180deg,var(--primary-light),var(--primary));border-radius:6px 6px 0 0;"></div>
+                  </div>
+                </div>
+                <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;">
+                  <span style="font-size:11px;color:var(--text-light);">Jun</span>
+                  <div style="width:100%;background:var(--bg-light);border-radius:6px 6px 0 0;height:140px;position:relative;overflow:hidden;">
+                    <div style="position:absolute;bottom:0;width:100%;height:90%;background:linear-gradient(180deg,var(--primary-light),var(--primary));border-radius:6px 6px 0 0;"></div>
+                  </div>
+                </div>
+              </div>
+              <div style="display:flex;justify-content:center;gap:30px;margin-top:15px;padding-top:15px;border-top:1px solid #f0f0f0;">
+                <div style="display:flex;align-items:center;gap:8px;">
+                  <div style="width:12px;height:12px;border-radius:3px;background:var(--primary);"></div>
+                  <span style="font-size:13px;color:var(--text-light);">Applications</span>
+                </div>
+                <div style="display:flex;align-items:center;gap:8px;">
+                  <div style="width:12px;height:12px;border-radius:3px;background:#10b981;"></div>
+                  <span style="font-size:13px;color:var(--text-light);">Approved</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service Distribution -->
+          <div class="dashboard-card">
+            <div class="card-header">
+              <h3>Service Distribution</h3>
+              <span style="font-size:13px;color:var(--text-light);">Top services by volume</span>
+            </div>
+            <div class="card-body">
+              <div style="margin-bottom:15px;">
+                <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:5px;">
+                  <span style="color:var(--text-dark);font-weight:500;">Passport</span>
+                  <span style="color:var(--text-light);">35%</span>
+                </div>
+                <div style="height:8px;background:#e5e7eb;border-radius:4px;overflow:hidden;">
+                  <div style="height:100%;width:35%;background:var(--primary);border-radius:4px;"></div>
+                </div>
+              </div>
+              <div style="margin-bottom:15px;">
+                <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:5px;">
+                  <span style="color:var(--text-dark);font-weight:500;">Tax Filing</span>
+                  <span style="color:var(--text-light);">22%</span>
+                </div>
+                <div style="height:8px;background:#e5e7eb;border-radius:4px;overflow:hidden;">
+                  <div style="height:100%;width:22%;background:#1a73e8;border-radius:4px;"></div>
+                </div>
+              </div>
+              <div style="margin-bottom:15px;">
+                <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:5px;">
+                  <span style="color:var(--text-dark);font-weight:500;">ID Card</span>
+                  <span style="color:var(--text-light);">18%</span>
+                </div>
+                <div style="height:8px;background:#e5e7eb;border-radius:4px;overflow:hidden;">
+                  <div style="height:100%;width:18%;background:#10b981;border-radius:4px;"></div>
+                </div>
+              </div>
+              <div style="margin-bottom:15px;">
+                <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:5px;">
+                  <span style="color:var(--text-dark);font-weight:500;">Visa</span>
+                  <span style="color:var(--text-light);">15%</span>
+                </div>
+                <div style="height:8px;background:#e5e7eb;border-radius:4px;overflow:hidden;">
+                  <div style="height:100%;width:15%;background:#f59e0b;border-radius:4px;"></div>
+                </div>
+              </div>
+              <div>
+                <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:5px;">
+                  <span style="color:var(--text-dark);font-weight:500;">Birth Certificate</span>
+                  <span style="color:var(--text-light);">10%</span>
+                </div>
+                <div style="height:8px;background:#e5e7eb;border-radius:4px;overflow:hidden;">
+                  <div style="height:100%;width:10%;background:#7c3aed;border-radius:4px;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- User Growth + Recent Activity -->
+        <div class="dashboard-grid-2">
+          <div class="dashboard-card">
+            <div class="card-header">
+              <h3>User Growth</h3>
+              <a href="#">View Details</a>
+            </div>
+            <div class="card-body">
+              <div style="display:flex;align-items:flex-end;gap:8px;height:120px;padding-top:10px;">
+                <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;">
+                  <span style="font-size:10px;color:var(--text-light);">Mon</span>
+                  <div style="width:100%;background:var(--bg-light);border-radius:4px 4px 0 0;height:100px;position:relative;overflow:hidden;">
+                    <div style="position:absolute;bottom:0;width:100%;height:40%;background:linear-gradient(180deg,#10b981,#059669);border-radius:4px 4px 0 0;"></div>
+                  </div>
+                </div>
+                <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;">
+                  <span style="font-size:10px;color:var(--text-light);">Tue</span>
+                  <div style="width:100%;background:var(--bg-light);border-radius:4px 4px 0 0;height:100px;position:relative;overflow:hidden;">
+                    <div style="position:absolute;bottom:0;width:100%;height:55%;background:linear-gradient(180deg,#10b981,#059669);border-radius:4px 4px 0 0;"></div>
+                  </div>
+                </div>
+                <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;">
+                  <span style="font-size:10px;color:var(--text-light);">Wed</span>
+                  <div style="width:100%;background:var(--bg-light);border-radius:4px 4px 0 0;height:100px;position:relative;overflow:hidden;">
+                    <div style="position:absolute;bottom:0;width:100%;height:35%;background:linear-gradient(180deg,#10b981,#059669);border-radius:4px 4px 0 0;"></div>
+                  </div>
+                </div>
+                <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;">
+                  <span style="font-size:10px;color:var(--text-light);">Thu</span>
+                  <div style="width:100%;background:var(--bg-light);border-radius:4px 4px 0 0;height:100px;position:relative;overflow:hidden;">
+                    <div style="position:absolute;bottom:0;width:100%;height:70%;background:linear-gradient(180deg,#10b981,#059669);border-radius:4px 4px 0 0;"></div>
+                  </div>
+                </div>
+                <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;">
+                  <span style="font-size:10px;color:var(--text-light);">Fri</span>
+                  <div style="width:100%;background:var(--bg-light);border-radius:4px 4px 0 0;height:100px;position:relative;overflow:hidden;">
+                    <div style="position:absolute;bottom:0;width:100%;height:60%;background:linear-gradient(180deg,#10b981,#059669);border-radius:4px 4px 0 0;"></div>
+                  </div>
+                </div>
+                <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;">
+                  <span style="font-size:10px;color:var(--text-light);">Sat</span>
+                  <div style="width:100%;background:var(--bg-light);border-radius:4px 4px 0 0;height:100px;position:relative;overflow:hidden;">
+                    <div style="position:absolute;bottom:0;width:100%;height:25%;background:linear-gradient(180deg,#10b981,#059669);border-radius:4px 4px 0 0;"></div>
+                  </div>
+                </div>
+                <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;">
+                  <span style="font-size:10px;color:var(--text-light);">Sun</span>
+                  <div style="width:100%;background:var(--bg-light);border-radius:4px 4px 0 0;height:100px;position:relative;overflow:hidden;">
+                    <div style="position:absolute;bottom:0;width:100%;height:20%;background:linear-gradient(180deg,#10b981,#059669);border-radius:4px 4px 0 0;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dashboard-card">
+            <div class="card-header">
+              <h3>Recent Reports</h3>
+              <a href="#">Generate</a>
+            </div>
+            <div class="card-body">
+              <ul class="activity-list">
+                <li>
+                  <div class="activity-icon blue"><i class="fas fa-file-pdf"></i></div>
+                  <div class="activity-info">
+                    <p><strong>Monthly Report - June 2026</strong></p>
+                    <span>Generated 2 days ago | 2.4 MB</span>
+                  </div>
+                  <a href="#" style="color:var(--primary);font-size:13px;font-weight:600;text-decoration:none;"><i class="fas fa-download"></i></a>
+                </li>
+                <li>
+                  <div class="activity-icon green"><i class="fas fa-file-excel"></i></div>
+                  <div class="activity-info">
+                    <p><strong>User Activity Export</strong></p>
+                    <span>Generated 5 days ago | 1.8 MB</span>
+                  </div>
+                  <a href="#" style="color:var(--primary);font-size:13px;font-weight:600;text-decoration:none;"><i class="fas fa-download"></i></a>
+                </li>
+                <li>
+                  <div class="activity-icon orange"><i class="fas fa-file-alt"></i></div>
+                  <div class="activity-info">
+                    <p><strong>Quarterly Performance Review</strong></p>
+                    <span>Generated 2 weeks ago | 3.2 MB</span>
+                  </div>
+                  <a href="#" style="color:var(--primary);font-size:13px;font-weight:600;text-decoration:none;"><i class="fas fa-download"></i></a>
+                </li>
+                <li>
+                  <div class="activity-icon purple"><i class="fas fa-file-csv"></i></div>
+                  <div class="activity-info">
+                    <p><strong>Application Statistics CSV</strong></p>
+                    <span>Generated 3 weeks ago | 0.6 MB</span>
+                  </div>
+                  <a href="#" style="color:var(--primary);font-size:13px;font-weight:600;text-decoration:none;"><i class="fas fa-download"></i></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

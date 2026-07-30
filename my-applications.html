@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Applications - GovServices</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/webp" href="images/stackly logo.webp">
+</head>
+<body class="dashboard-body">
+
+  <div class="sidebar-overlay"></div>
+
+  <div class="dashboard-layout">
+
+    <aside class="dashboard-sidebar">
+      <div class="sidebar-header">
+        <a href="index.html" class="logo">
+          <img src="images/stackly logo.webp" alt="GovServices" style="height:60px;width:auto;">
+        </a>
+      </div>
+
+      <div class="sidebar-user">
+        <div class="avatar display-avatar"></div>
+        <div class="user-info">
+          <h4 class="display-name"></h4>
+          <span class="display-role"></span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-label">Main</div>
+        <a href="dashboard-user.html"><i class="fas fa-th-large"></i> Dashboard</a>
+        <a href="my-applications.html" class="active"><i class="fas fa-file-alt"></i> My Applications</a>
+        <a href="service-history.html"><i class="fas fa-clock"></i> Service History</a>
+        <a href="my-profile.html"><i class="fas fa-user"></i> My Profile</a>
+        <a href="notifications.html"><i class="fas fa-bell"></i> Notifications</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <a href="#" class="logout-link"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </div>
+    </aside>
+
+    <div class="dashboard-main">
+
+      <div class="dashboard-topbar">
+        <div style="display:flex;align-items:center;gap:15px;">
+          <button class="toggle-sidebar"><i class="fas fa-bars"></i></button>
+          <h1 class="page-title">My Applications</h1>
+        </div>
+        <div class="topbar-right">
+          <div class="notification-icon">
+            <i class="fas fa-bell"></i>
+            <span class="badge">3</span>
+          </div>
+          <div class="user-dropdown">
+            <div class="avatar-sm display-avatar"></div>
+            <span class="display-name"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dashboard-content">
+
+        <div class="page-header-row">
+          <div>
+            <h2>Your Applications</h2>
+            <p>Track and manage all your submitted applications.</p>
+          </div>
+          <div class="page-actions">
+            <div class="search-wrap">
+              <input type="text" placeholder="Search applications..." class="search-input">
+              <i class="fas fa-search search-icon"></i>
+            </div>
+            <a href="#" class="btn-primary-action"><i class="fas fa-plus"></i> New Application</a>
+          </div>
+        </div>
+
+        <div class="filter-btns">
+          <button class="filter-btn active">All</button>
+          <button class="filter-btn">Pending</button>
+          <button class="filter-btn">Approved</button>
+          <button class="filter-btn">Rejected</button>
+          <button class="filter-btn">Draft</button>
+        </div>
+
+        <div class="dashboard-card">
+          <div class="card-body" style="padding:0;">
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Application</th>
+                    <th>ID</th>
+                    <th>Date Submitted</th>
+                    <th>Status</th>
+                    <th>Last Updated</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td data-label="Application">Passport Application</td>
+                    <td data-label="ID">#PAS-2024-0842</td>
+                    <td data-label="Date">12 Jun 2026</td>
+                    <td data-label="Status"><span class="status-badge active">Approved</span></td>
+                    <td data-label="Updated">15 Jun 2026</td>
+                    <td data-label="Action"><button class="action-btn">View</button></td>
+                  </tr>
+                  <tr>
+                    <td data-label="Application">Birth Certificate Request</td>
+                    <td data-label="ID">#BRT-2024-0917</td>
+                    <td data-label="Date">10 Jun 2026</td>
+                    <td data-label="Status"><span class="status-badge pending">Pending</span></td>
+                    <td data-label="Updated">12 Jun 2026</td>
+                    <td data-label="Action"><button class="action-btn">View</button></td>
+                  </tr>
+                  <tr>
+                    <td data-label="Application">Tax Filing - 2025</td>
+                    <td data-label="ID">#TAX-2024-0651</td>
+                    <td data-label="Date">5 Jun 2026</td>
+                    <td data-label="Status"><span class="status-badge pending">Under Review</span></td>
+                    <td data-label="Updated">8 Jun 2026</td>
+                    <td data-label="Action"><button class="action-btn">View</button></td>
+                  </tr>
+                  <tr>
+                    <td data-label="Application">Visa Renewal</td>
+                    <td data-label="ID">#VIS-2024-0328</td>
+                    <td data-label="Date">28 May 2026</td>
+                    <td data-label="Status"><span class="status-badge completed">Completed</span></td>
+                    <td data-label="Updated">2 Jun 2026</td>
+                    <td data-label="Action"><button class="action-btn">View</button></td>
+                  </tr>
+                  <tr>
+                    <td data-label="Application">Driver's License Renewal</td>
+                    <td data-label="ID">#DRV-2024-0275</td>
+                    <td data-label="Date">20 May 2026</td>
+                    <td data-label="Status"><span class="status-badge inactive">Rejected</span></td>
+                    <td data-label="Updated">25 May 2026</td>
+                    <td data-label="Action"><button class="action-btn">View</button></td>
+                  </tr>
+                  <tr>
+                    <td data-label="Application">Property Tax Payment</td>
+                    <td data-label="ID">#PRP-2024-0213</td>
+                    <td data-label="Date">15 May 2026</td>
+                    <td data-label="Status"><span class="status-badge active">Approved</span></td>
+                    <td data-label="Updated">18 May 2026</td>
+                    <td data-label="Action"><button class="action-btn">View</button></td>
+                  </tr>
+                  <tr>
+                    <td data-label="Application">National ID Renewal</td>
+                    <td data-label="ID">#NID-2024-0189</td>
+                    <td data-label="Date">10 May 2026</td>
+                    <td data-label="Status"><span class="status-badge pending">Draft</span></td>
+                    <td data-label="Updated">12 May 2026</td>
+                    <td data-label="Action"><button class="action-btn">Edit</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div style="display:flex;justify-content:center;gap:8px;margin-top:20px;">
+          <button style="width:36px;height:36px;border-radius:8px;border:2px solid #e5e7eb;background:var(--white);color:var(--text-light);cursor:pointer;font-weight:600;transition:var(--transition);">&laquo;</button>
+          <button style="width:36px;height:36px;border-radius:8px;border:none;background:var(--primary);color:var(--white);cursor:pointer;font-weight:600;">1</button>
+          <button style="width:36px;height:36px;border-radius:8px;border:2px solid #e5e7eb;background:var(--white);color:var(--text-dark);cursor:pointer;font-weight:600;transition:var(--transition);">2</button>
+          <button style="width:36px;height:36px;border-radius:8px;border:2px solid #e5e7eb;background:var(--white);color:var(--text-dark);cursor:pointer;font-weight:600;transition:var(--transition);">3</button>
+          <button style="width:36px;height:36px;border-radius:8px;border:2px solid #e5e7eb;background:var(--white);color:var(--text-light);cursor:pointer;font-weight:600;transition:var(--transition);">&raquo;</button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
